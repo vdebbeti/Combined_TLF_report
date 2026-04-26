@@ -1,0 +1,27 @@
+# params_csr.yaml — Clinical Study Report (full safety section)
+# Usage from R:
+#   rmarkdown::render("report.Rmd",
+#     params = yaml::read_yaml("params_csr.yaml"))
+# Usage from CLI via render.R:
+#   Rscript render.R --study_id="STUDY-001" --report_type="CSR" \
+#     --data_cutoff="2026-03-31"
+
+study_id: "STUDY-001"
+protocol_title: "A Phase III Randomized Study of Test Drug vs Placebo in Patients with Advanced Disease"
+sponsor: "PharmaCorp International"
+data_cutoff: "2026-03-31"
+report_type: "CSR"
+
+# File paths (relative to report.Rmd location)
+outputs_dir: "./outputs/rtf/"
+manifest_file: "./manifest.csv"
+
+# TOC depth: 3 for full CSR to give reviewers maximum navigation granularity
+toc_depth: 3
+
+# null = all domains in manifest (CSR includes everything)
+include_domains: ~
+
+# For CSR with 400+ outputs, LibreOffice gives better fidelity on complex tables
+# Switch to "lo_only" if your SAS RTF tables use non-standard formatting
+conversion_strategy: "auto"

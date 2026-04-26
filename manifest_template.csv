@@ -1,0 +1,13 @@
+# MANIFEST TEMPLATE — delete this comment row before use
+# output_id    : Unique identifier for this output, e.g. T14-3-1-1 (table) or F14-1-1 (figure)
+# domain       : CDISC domain code: AE LB VS EG CM MH EX TU DS (or custom)
+# category     : Sub-grouping within domain, e.g. "Summary" "Severity" "Shift Tables"
+# title_1      : Optional TOC/heading level 1 text for this output (falls back to category if omitted)
+# title_2      : Optional TOC/heading level 2 text for this output (falls back to title if omitted)
+# title        : Human-readable display title shown in section header (legacy fallback for title_2)
+# filename     : Output filename with extension relative to outputs_dir, e.g. t_ae_summary.rtf, figure1.png, plot_ae_rate.pdf
+# output_type  : "table" (rendered at 150 DPI) or "figure" (rendered at 200 DPI)
+# display_order: Integer sort key — must be unique within each domain+category combination
+# description  : Optional one-sentence context shown before the output image (may be empty)
+# include      : TRUE to render in this report; FALSE to show a "Not included" placeholder
+output_id,domain,category,title_1,title_2,title,filename,output_type,display_order,description,include

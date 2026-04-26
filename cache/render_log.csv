@@ -1,0 +1,14 @@
+output_id,filename,include,conversion_method,quality_check_pass
+T14-1-1,t_ae_summary.rtf,TRUE,libreoffice,NA
+T14-1-2,t_ae_severity.rtf,TRUE,libreoffice,NA
+T14-1-3,t_ae_serious.rtf,TRUE,libreoffice,NA
+R14-1-4,r_listing_subjects.html,TRUE,html,NA
+T14-5-1,t_cm_summary.rtf,FALSE,placeholder,NA
+T14-4-1,t_eg_summary.rtf,TRUE,libreoffice,NA
+T14-6-1,t_ex_summary.rtf,TRUE,libreoffice,NA
+R14-6-2,r_plot_exposure.png,TRUE,image,NA
+T14-2-1,t_lb_summary.rtf,TRUE,libreoffice,NA
+T14-2-2,t_lb_heme_shift.rtf,TRUE,libreoffice,NA
+R14-2-3,r_table_labs.png,TRUE,image,NA
+T14-3-1,t_vs_summary.rtf,TRUE,libreoffice,NA
+F14-3-1,f_vs_sbp.rtf,TRUE,libreoffice,NA
